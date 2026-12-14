@@ -1,8 +1,14 @@
+mkdir trabajoDeClase
+cd trabajoDeClase
 git init -b main
  printf "# Indie Game Studio\n" > README.md
  printf "*.class\n.idea/\ntarget/\n" > .gitignore
 git status
+git add README.md .gitignore
+git status
+git commit -m "Version inicial"
 git log --oneline
 git remote add origin https://github.com/gonzalezcarrerosamuel/Guithub-Samuel-y-Juan-Antonio.git
 git remote -v
 git push -u origin main
+git status
